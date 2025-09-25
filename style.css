@@ -1,0 +1,110 @@
+body 
+{
+    background-color: white;
+}
+
+
+section 
+{
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.list 
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    list-style-type: none;
+}
+
+.image-gallery 
+{
+    margin-bottom: 10px;
+}
+
+
+form 
+{
+    display: flex;
+    justify-content: flex-start;
+}
+
+
+.grid .list
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.grid .image-gallery 
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.flexbox .list 
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.flexbox .image-gallery 
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.flexbox form 
+{
+    display: flex;
+}
+
+.inline .list 
+{
+    display: inline;
+}
+
+.inline .image-gallery 
+{
+    display: inline;
+}
+
+.inline form 
+{
+    display: inline;
+}
+
+.block .list 
+{
+    display: block;
+}
+
+.block .image-gallery 
+{
+    display: block;
+}
+
+.block form 
+{
+    display: block;
+}
+
+.inline .list 
+{
+    display: inline;
+}
+
+.inline .list li 
+{
+    display: inline;
+}
+
+.block .list {
+    display: inline-block;
+    list-style: none;
+}
+
+.block .list li {
+    display: inline-block;
+}
